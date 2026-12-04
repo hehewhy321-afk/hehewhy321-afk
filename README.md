@@ -88,10 +88,9 @@ Other            █░░░░░░░░░░░░░░░░░░░   
 
 | Project | Description | Stack |
 |---|---|---|
-| [**BCA Connect**](https://github.com/hehewhy321-afk/bca-connect-ai) | Student portal for BCA Association, MMAMC College | React · Supabase · AI |
-| [**Ramaul**](https://github.com/hehewhy321-afk/ramaul) | Village-level governance & citizen engagement platform, Siraha | Next.js · PostgreSQL |
-| [**Koshi Labtest**](https://github.com/hehewhy321-afk/koshi-province-labtest) | Digital access portal for Koshi Province Public Health Lab | React · Node.js |
-| [**Hangoutly**](https://github.com/hehewhy321-afk/hangoutly) | Verified marketplace for time-based social companionship | Next.js · Prisma |
+| [**OpenChord**](https://github.com/hehewhy321-afk/openchord) | Openchord is alternative of Bitchord with more layout design- A modern YouTube music client with clean aesthetics Design |
+| [**Nepal Election Result**](https://github.com/hehewhy321-afk/nepal-election-result-2082) | A real-time, open-source web portal for tracking Nepal's 2082 Pratinidhi Sabha (House of Representatives) election results
+| [**Byapar**](https://github.com/hehewhy321-afk/byapar) | Byapar is an industry-grade, offline-first business management platform designed specifically for Micro, Small, and Medium Enterprises (MSMEs) in Nepal
 
 ---
 
