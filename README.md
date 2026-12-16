@@ -89,8 +89,8 @@ Other            █░░░░░░░░░░░░░░░░░░░   
 | Project | Description | Stack |
 |---|---|---|
 | [**OpenChord**](https://github.com/hehewhy321-afk/openchord) | Openchord is alternative of Bitchord with more layout design- A modern YouTube music client with clean aesthetics Design |
-| [**Nepal Election Result**](https://github.com/hehewhy321-afk/nepal-election-result-2082) | A real-time, open-source web portal for tracking Nepal's 2082 Pratinidhi Sabha (House of Representatives) election results
-| [**Byapar**](https://github.com/hehewhy321-afk/byapar) | Byapar is an industry-grade, offline-first business management platform designed specifically for Micro, Small, and Medium Enterprises (MSMEs) in Nepal
+| [**Cloudstream Desktop**]([https://github.com/hehewhy321-afk/nepal-election-result-2082](https://github.com/hehewhy321-afk/cloudstream-desktop)) | CloudStream desktop client for Windows and Linux. Stream media and manage extensions seamlessly
+
 
 ---
 
