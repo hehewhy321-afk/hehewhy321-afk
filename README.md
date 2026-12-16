@@ -88,8 +88,8 @@ Other            █░░░░░░░░░░░░░░░░░░░   
 
 | Project | Description | Stack |
 |---|---|---|
-| [**OpenChord**](https://github.com/hehewhy321-afk/openchord) | Openchord is alternative of Bitchord with more layout design- A modern YouTube music client with clean aesthetics Design |
-| [**Cloudstream Desktop**]([https://github.com/hehewhy321-afk/nepal-election-result-2082](https://github.com/hehewhy321-afk/cloudstream-desktop)) | CloudStream desktop client for Windows and Linux. Stream media and manage extensions seamlessly
+| [**OpenChord**](https://github.com/hehewhy321-afk/openchord) | Openchord is alternative of Bitchord with more layout design- A modern YouTube music client with clean aesthetics Design |Kotlin
+| [**Cloudstream Desktop**](https://github.com/hehewhy321-afk/cloudstream-desktop) | CloudStream desktop client for Windows and Linux. Stream media and manage extensions seamlessly | Rust, TypeScript
 
 
 ---
